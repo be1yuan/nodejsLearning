@@ -291,12 +291,12 @@ node csv-to-json.js input.csv output.json
 
 ## ✅ 今日产出
 
-- [ ] 理解 EventEmitter 的使用场景和 API
-- [ ] 掌握 Buffer 的创建和编码转换
-- [ ] 理解流的四种类型和 pipe/pipeline 的使用
-- [ ] 完成练习 1（事件驱动下载管理器）
-- [ ] 完成练习 2（大文件行数统计）
-- [ ] 完成练习 3（CSV 转 JSON 转换器）
+- [√] 理解 EventEmitter 的使用场景和 API
+- [√] 掌握 Buffer 的创建和编码转换
+- [√] 理解流的四种类型和 pipe/pipeline 的使用
+- [√] 完成练习 1（事件驱动下载管理器）
+- [√] 完成练习 2（大文件行数统计）
+- [√] 完成练习 3（CSV 转 JSON 转换器）
 
 ## 📚 延伸阅读
 
