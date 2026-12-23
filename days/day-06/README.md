@@ -287,11 +287,11 @@ const data = await retry(
 
 ## ✅ 今日产出
 
-- [ ] 掌握 Promise.all/allSettled/race/any 的使用场景
-- [ ] 理解 async/await 的常见陷阱
-- [ ] 完成练习 1（并发任务调度器）
-- [ ] 完成练习 2（Promise 超时包装器）
-- [ ] 完成练习 3（重试机制）
+- [√] 掌握 Promise.all/allSettled/race/any 的使用场景
+- [√] 理解 async/await 的常见陷阱
+- [√] 完成练习 1（并发任务调度器）
+- [√] 完成练习 2（Promise 超时包装器）
+- [√] 完成练习 3（重试机制）
 
 ## 📚 延伸阅读
 
