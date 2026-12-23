@@ -308,8 +308,8 @@ function createBlockDetector(thresholdMs = 100) {
 - [√] 能正确预测 nextTick/Promise/setTimeout/setImmediate 的执行顺序
 - [√] 理解 libuv 和 I/O 多路复用的原理
 - [√] 完成练习 1（顺序预测）
-- [ ] 完成练习 2（事件循环可视化）
-- [ ] 完成练习 3（阻塞检测器）
+- [√] 完成练习 2（事件循环可视化）
+- [√] 完成练习 3（阻塞检测器）
 
 ## 📚 延伸阅读
 
